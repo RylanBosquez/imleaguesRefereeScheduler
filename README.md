@@ -12,7 +12,7 @@ Clone the repo, then install dependencies inside a virtualenv:
 
 ```powershell
 git clone https://github.com/RylanBosquez/imleaguesRefereeScheduler.git
-cd imleaguesRefScheduler
+cd imleaguesRefereeScheduler
 python -m venv .venv
 .venv\Scripts\activate.bat
 pip install -r requirements.txt
